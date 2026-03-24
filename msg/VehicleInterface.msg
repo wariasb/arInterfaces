@@ -1,0 +1,5 @@
+float32 throttle_feedback
+float32 brake_feedback
+float32 steering_feedback
+float32 steering_angle_rad
+float32 steering_angle_deg

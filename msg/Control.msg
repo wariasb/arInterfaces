@@ -1,0 +1,3 @@
+float32 steering_command
+float32 throttle_command
+float32 brake_command
